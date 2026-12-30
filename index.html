@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huellitas · Clínica Veterinaria</title>
+  <meta name="description" content="Clínica veterinaria Huellitas: consultas, vacunación, cirugía, estética y urgencias 24/7 para perros, gatos y mascotas exóticas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Huellitas, ir al inicio">
+        <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
+          <ellipse cx="32" cy="42" rx="14" ry="12"/>
+          <ellipse cx="14" cy="26" rx="6" ry="8"/>
+          <ellipse cx="25" cy="16" rx="6" ry="8"/>
+          <ellipse cx="39" cy="16" rx="6" ry="8"/>
+          <ellipse cx="50" cy="26" rx="6" ry="8"/>
+        </svg>
+        <span>Huellitas</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle__label" aria-label="Abrir menú">
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary btn--small">Agendar cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Clínica veterinaria · Urgencias 24/7</p>
+          <h1>Cuidamos a quien te espera en casa moviendo la cola.</h1>
+          <p class="hero__lead">
+            Medicina preventiva, cirugía y atención de urgencias con un equipo que trata
+            a tu mascota como parte de su propia familia.
+          </p>
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary">Agendar una cita</a>
+            <a href="tel:+523300000000" class="btn btn--ghost">Urgencias: 33 0000 0000</a>
+          </div>
+          <ul class="hero__badges">
+            <li><strong>+12</strong> años de experiencia</li>
+            <li><strong>8,500</strong> pacientes felices</li>
+            <li><strong>4.9★</strong> en reseñas</li>
+          </ul>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="blob"></div>
+          <!-- Ilustración: perro y gato -->
+          <svg class="hero__pets" viewBox="0 0 400 360">
+            <!-- Perro -->
+            <g class="dog">
+              <ellipse cx="150" cy="300" rx="95" ry="18" class="shadow"/>
+              <path d="M80 300 Q70 200 150 190 Q230 200 220 300 Z" class="dog__body"/>
+              <circle cx="150" cy="150" r="70" class="dog__head"/>
+              <path d="M88 110 Q60 150 78 200 Q100 190 104 140 Z" class="dog__ear"/>
+              <path d="M212 110 Q240 150 222 200 Q200 190 196 140 Z" class="dog__ear"/>
+              <ellipse cx="150" cy="180" rx="34" ry="26" class="dog__snout"/>
+              <ellipse cx="150" cy="168" rx="12" ry="9" class="eye"/>
+              <circle cx="125" cy="140" r="8" class="eye"/>
+              <circle cx="175" cy="140" r="8" class="eye"/>
+              <circle cx="128" cy="137" r="2.5" class="shine"/>
+              <circle cx="178" cy="137" r="2.5" class="shine"/>
+              <path d="M140 190 Q150 200 160 190" class="mouth"/>
+              <path d="M150 194 Q150 212 160 210 Q166 200 156 194" class="tongue"/>
+              <rect x="110" y="212" width="80" height="12" rx="6" class="collar"/>
+              <circle cx="150" cy="232" r="9" class="tag"/>
+            </g>
+            <!-- Gato -->
+            <g class="cat">
+              <ellipse cx="300" cy="305" rx="70" ry="14" class="shadow"/>
+              <path d="M250 305 Q240 230 300 222 Q360 230 350 305 Z" class="cat__body"/>
+              <path d="M350 290 Q395 280 380 230 Q372 215 362 226 Q372 260 345 270 Z" class="cat__body"/>
+              <circle cx="300" cy="190" r="48" class="cat__head"/>
+              <path d="M260 170 L262 125 L292 148 Z" class="cat__head"/>
+              <path d="M340 170 L338 125 L308 148 Z" class="cat__head"/>
+              <path d="M268 160 L269 137 L285 150 Z" class="cat__ear-in"/>
+              <path d="M332 160 L331 137 L315 150 Z" class="cat__ear-in"/>
+              <ellipse cx="282" cy="188" rx="6" ry="8" class="eye"/>
+              <ellipse cx="318" cy="188" rx="6" ry="8" class="eye"/>
+              <path d="M295 204 L305 204 L300 210 Z" class="nose"/>
+              <path d="M300 210 Q294 218 288 214 M300 210 Q306 218 312 214" class="mouth"/>
+              <path d="M262 205 L240 200 M262 212 L240 214 M338 205 L360 200 M338 212 L360 214" class="whisker"/>
+            </g>
+            <!-- Corazón -->
+            <path class="heart" d="M245 70 C245 55 265 50 270 65 C275 50 295 55 295 70 C295 85 270 98 270 98 C270 98 245 85 245 70 Z"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICIOS ========== -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Lo que hacemos</p>
+          <h2>Servicios para cada etapa de su vida</h2>
+          <p>Desde la primera vacuna hasta los cuidados de la edad dorada.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M9 12h6M12 9v6"/></svg>
+            </div>
+            <h3>Consulta general</h3>
+            <p>Revisión completa, diagnóstico y plan de tratamiento personalizado.</p>
+            <span class="card__price">Desde $350</span>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9l-8 8-4 1 1-4 8-8zM7 17l-5 5"/></svg>
+            </div>
+            <h3>Vacunación y desparasitación</h3>
+            <p>Esquemas completos para cachorros, gatitos y refuerzos anuales.</p>
+            <span class="card__price">Desde $280</span>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>
+            </div>
+            <h3>Cirugía</h3>
+            <p>Esterilización y cirugía de tejidos blandos con anestesia monitoreada.</p>
+            <span class="card__price">Previa valoración</span>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c2 3 8 3 10 0M6 8h12l-1 13H7L6 8z"/><path d="M10 12v5M14 12v5"/></svg>
+            </div>
+            <h3>Estética y baño</h3>
+            <p>Baño medicado, corte de raza, limpieza dental y de oídos.</p>
+            <span class="card__price">Desde $250</span>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+            </div>
+            <h3>Laboratorio y rayos X</h3>
+            <p>Análisis clínicos, ultrasonido y radiografía digital en sitio.</p>
+            <span class="card__price">Resultados el mismo día</span>
+          </article>
+
+          <article class="card card--highlight">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>Urgencias 24/7</h3>
+            <p>Médicos de guardia todos los días del año, incluso festivos.</p>
+            <a href="tel:+523300000000" class="card__link">Llamar ahora →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NOSOTROS ========== -->
+    <section class="section about" id="nosotros">
+      <div class="container about__inner">
+        <div class="about__media" aria-hidden="true">
+          <div class="about__frame">
+            <span class="paw paw--1"></span>
+            <span class="paw paw--2"></span>
+            <span class="paw paw--3"></span>
+            <span class="paw paw--4"></span>
+            <p class="about__quote">“Sin miedo, sin prisa, con cariño.”</p>
+          </div>
+        </div>
+
+        <div class="about__text">
+          <p class="eyebrow">Por qué elegirnos</p>
+          <h2>Una clínica pensada para que tu mascota no tenga miedo</h2>
+          <p>
+            Trabajamos con protocolos <em>Fear Free</em>: salas separadas para perros y gatos,
+            feromonas calmantes y manejo suave. Menos estrés significa mejores diagnósticos
+            y visitas más tranquilas para todos.
+          </p>
+          <ul class="checklist">
+            <li>Sala de espera exclusiva para gatos</li>
+            <li>Expediente digital y recordatorios por WhatsApp</li>
+            <li>Hospitalización con monitoreo continuo</li>
+            <li>Atención a conejos, aves y reptiles</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EQUIPO ========== -->
+    <section class="section team" id="equipo">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Nuestro equipo</p>
+          <h2>Las manos que los cuidan</h2>
+        </header>
+
+        <div class="team__grid">
+          <article class="member">
+            <div class="member__avatar member__avatar--a">MR</div>
+            <h3>Dra. Mariana Ríos</h3>
+            <p class="member__role">Directora médica · Medicina interna</p>
+          </article>
+          <article class="member">
+            <div class="member__avatar member__avatar--b">JL</div>
+            <h3>Dr. Javier López</h3>
+            <p class="member__role">Cirugía y ortopedia</p>
+          </article>
+          <article class="member">
+            <div class="member__avatar member__avatar--c">SC</div>
+            <h3>Dra. Sofía Castro</h3>
+            <p class="member__role">Felinos y animales exóticos</p>
+          </article>
+          <article class="member">
+            <div class="member__avatar member__avatar--d">AG</div>
+            <h3>Andrea Gómez</h3>
+            <p class="member__role">Estética canina y felina</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== OPINIONES ========== -->
+    <section class="section reviews" id="opiniones">
+      <div class="container">
+        <header class="section__head section__head--light">
+          <p class="eyebrow">Opiniones</p>
+          <h2>Lo que dicen sus humanos</h2>
+        </header>
+
+        <div class="reviews__grid">
+          <figure class="review">
+            <blockquote>“Llegamos de madrugada con Rocky intoxicado y lo atendieron en minutos. Hoy está perfecto. Eternamente agradecidos.”</blockquote>
+            <figcaption><strong>Laura M.</strong> · tutora de Rocky 🐶</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>“Mi gata odiaba ir al veterinario. Aquí por fin la revisan sin que salga traumada. La sala de gatos hace la diferencia.”</blockquote>
+            <figcaption><strong>Carlos R.</strong> · tutor de Mishi 🐱</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>“Explican todo con paciencia y los precios son claros desde el inicio. Muy recomendables.”</blockquote>
+            <figcaption><strong>Fernanda T.</strong> · tutora de Kiwi 🐰</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="section contact" id="contacto">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <p class="eyebrow">Contacto</p>
+          <h2>Agenda su próxima visita</h2>
+          <p>Déjanos tus datos y te confirmamos la cita en menos de 1 hora.</p>
+
+          <dl class="info-list">
+            <div>
+              <dt>Dirección</dt>
+              <dd>Av. de las Mascotas 123, Col. Centro</dd>
+            </div>
+            <div>
+              <dt>Teléfono</dt>
+              <dd><a href="tel:+523300000000">33 0000 0000</a></dd>
+            </div>
+            <div>
+              <dt>Correo</dt>
+              <dd><a href="mailto:hola@huellitas.vet">hola@huellitas.vet</a></dd>
+            </div>
+          </dl>
+
+          <table class="hours">
+            <caption>Horario de consulta</caption>
+            <tbody>
+              <tr><th scope="row">Lunes a viernes</th><td>9:00 – 20:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>9:00 – 15:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>Solo urgencias</td></tr>
+              <tr class="hours__urgent"><th scope="row">Urgencias</th><td>24 horas, 365 días</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="form__row">
+            <label>
+              Tu nombre
+              <input type="text" name="nombre" autocomplete="name" required>
+            </label>
+            <label>
+              Teléfono
+              <input type="tel" name="telefono" autocomplete="tel" required>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>
+              Nombre de tu mascota
+              <input type="text" name="mascota" required>
+            </label>
+            <label>
+              Especie
+              <select name="especie">
+                <option>Perro</option>
+                <option>Gato</option>
+                <option>Conejo</option>
+                <option>Ave</option>
+                <option>Otro</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>
+              Servicio
+              <select name="servicio">
+                <option>Consulta general</option>
+                <option>Vacunación</option>
+                <option>Cirugía</option>
+                <option>Estética</option>
+                <option>Laboratorio</option>
+              </select>
+            </label>
+            <label>
+              Fecha preferida
+              <input type="date" name="fecha">
+            </label>
+          </div>
+          <label>
+            Cuéntanos qué necesita
+            <textarea name="mensaje" rows="4" placeholder="Síntomas, dudas, vacunas pendientes…"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">Solicitar cita</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PIE ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo logo--light">
+        <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
+          <ellipse cx="32" cy="42" rx="14" ry="12"/>
+          <ellipse cx="14" cy="26" rx="6" ry="8"/>
+          <ellipse cx="25" cy="16" rx="6" ry="8"/>
+          <ellipse cx="39" cy="16" rx="6" ry="8"/>
+          <ellipse cx="50" cy="26" rx="6" ry="8"/>
+        </svg>
+        <span>Huellitas</span>
+      </a>
+      <nav aria-label="Pie de página">
+        <ul class="footer__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">© 2026 Huellitas Clínica Veterinaria. Hecho con 🐾.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
